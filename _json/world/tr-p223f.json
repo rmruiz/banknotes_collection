@@ -1,0 +1,37 @@
+{
+  "id": "tr-p223f",
+  "pick_number": "P-223f",
+  "country_code": "tr",
+  "denomination": {
+    "value": 10,
+    "currency": "",
+    "iso4217": "TRY",
+    "subtype": "",
+    "alternatives": []
+  },
+  "year": 2022,
+  "precio": 0,
+  "numista": "https://es.numista.com/206385",
+  "signatures": [],
+  "themes": [],
+  "colnect": {
+    "url": "https://colnect.com/es/banknotes/banknote/141280-10_Turkish_Lira-2009-2026_Emission_9-T%C3%BCrkiye_Turqu%C3%ADa",
+    "group": ""
+  },
+  "commemorative": false,
+  "overprint": false,
+  "verificado": true,
+  "notes": {
+    "serie": "",
+    "bank": "",
+    "zone": "",
+    "vigencia": "",
+    "obs": ""
+  },
+  "specimens": [
+    {
+      "serial_number": "",
+      "condition": "F"
+    }
+  ]
+}

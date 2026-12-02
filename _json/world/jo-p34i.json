@@ -21,7 +21,7 @@
   },
   "commemorative": false,
   "overprint": false,
-  "verificado": false,
+  "verificado": true,
   "notes": {
     "serie": "",
     "bank": "",
@@ -31,7 +31,7 @@
   },
   "specimens": [
     {
-      "serial_number": "١٢٧٧٦٣",
+      "serial_number": "",
       "condition": "F"
     }
   ],

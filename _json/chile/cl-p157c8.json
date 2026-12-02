@@ -23,7 +23,7 @@
   },
   "commemorative": false,
   "overprint": false,
-  "verificado": false,
+  "verificado": true,
   "notes": {
     "serie": "",
     "bank": "",
@@ -34,7 +34,7 @@
   "specimens": [
     {
       "serial_number": "AA6076227",
-      "condition": "VF"
+      "condition": "XF"
     }
   ],
   "numista": "https://en.numista.com/214912",
