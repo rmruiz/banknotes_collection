@@ -12,9 +12,15 @@
   },
   "year": 2009,
   "precio": 1320,
-  "numista": "",
+  "numista": "https://es.numista.com/204866",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:togoloq_moldo",
+    "arte:qomuz",
+    "simbolo:escudo_de_armas_nacional",
+    "construccion:caravansarai_de_tash_rabat",
+    "lugar:montanas_de_tien_shan"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/17569-20_Som-2009-2016_Issue-Kirguistán",
     "group": ""
@@ -31,7 +37,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "CA5962008",
       "condition": "UNC"
     }
   ]

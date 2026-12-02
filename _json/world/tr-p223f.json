@@ -13,7 +13,10 @@
   "precio": 0,
   "numista": "https://es.numista.com/206385",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:cahit_arf",
+    "simbolo:estrella"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/141280-10_Turkish_Lira-2009-2026_Emission_9-T%C3%BCrkiye_Turqu%C3%ADa",
     "group": ""
@@ -30,7 +33,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "F 299 303419",
       "condition": "F"
     }
   ]

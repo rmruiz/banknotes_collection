@@ -11,9 +11,13 @@
   },
   "year": 1947,
   "precio": 22050,
-  "numista": "",
+  "numista": "https://es.numista.com/205206",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:bernardo_o_higgins",
+    "lugar:santiago",
+    "simbolo:logo_del_banco_central_de_chile"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/67542-5_Pesos-1940-1948_Issue-Chile",
     "group": ""
@@ -30,7 +34,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "027768",
       "condition": "VF"
     }
   ]

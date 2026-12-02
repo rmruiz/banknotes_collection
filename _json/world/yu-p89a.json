@@ -11,9 +11,13 @@
   },
   "year": 1978,
   "precio": 949,
-  "numista": "",
+  "numista": "https://es.numista.com/203458",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:obreros",
+    "lugar:belgrado",
+    "actividad:trabajo_industrial"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/15914-50_Dinara-Edicion_1978-Yugoslavia",
     "group": ""
@@ -30,7 +34,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "AE 5661367",
       "condition": "UNC"
     }
   ]

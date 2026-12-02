@@ -13,7 +13,12 @@
   "precio": 5000,
   "numista": "https://en.numista.com/205659",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "flora:copihue",
+    "personaje:gabriela_mistral",
+    "arte:alegoria_a_la_maternidad",
+    "arte:alegoria_a_las_artes"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/60653-5000_Pesos-1975-2009_Issue-Chile",
     "group": ""
@@ -30,7 +35,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "NC5638953",
       "condition": "F"
     }
   ]

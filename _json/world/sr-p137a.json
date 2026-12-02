@@ -11,9 +11,15 @@
   },
   "year": 1991,
   "precio": 1670,
-  "numista": "",
+  "numista": "https://es.numista.com/205295",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "flora:platanos",
+    "construccion:banco_central_de_suriname",
+    "fauna:tucan",
+    "actividad:cosecha_de_platanos",
+    "simbolo:escudo_de_armas"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/11736-10_Gulden-1991-1999_Issue-Surinam",
     "group": ""
@@ -30,7 +36,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "AE198098",
       "condition": "UNC"
     }
   ]

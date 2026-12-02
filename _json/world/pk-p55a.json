@@ -11,9 +11,13 @@
   },
   "year": 2007,
   "precio": 1629,
-  "numista": "",
+  "numista": "https://es.numista.com/211571",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:muhammad_ali_jinnah",
+    "lugar:mohen_jo_daro",
+    "construccion:mohen_jo_daro"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/15637-20_Rupees-2007-2026_Issue-Pakistán",
     "group": ""
@@ -30,7 +34,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "U1215173",
       "condition": "UNC"
     }
   ]

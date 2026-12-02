@@ -11,9 +11,14 @@
   },
   "year": 1986,
   "precio": 949,
-  "numista": "",
+  "numista": "https://es.numista.com/203020",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "lugar:pakistan",
+    "arte:caligrafia_urdu",
+    "construccion:mezquita_badshahi",
+    "simbolo:creciente_y_estrella"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/43389-2_Rupees-1983-2006_ND_Issue-Pakist%C3%A1n",
     "group": ""
@@ -30,7 +35,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "HF1805351",
       "condition": "UNC"
     }
   ]

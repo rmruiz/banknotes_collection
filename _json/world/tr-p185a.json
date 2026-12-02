@@ -11,9 +11,13 @@
   },
   "year": 1976,
   "precio": 949,
-  "numista": "",
+  "numista": "https://es.numista.com/206379",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:mustafa_kemal_ataturk",
+    "lugar:cascada_de_muradiye",
+    "flora:arboles"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/16334-5_Turkish_Lira-1968-6Emisyon_Türk_Lirası-Türkiye_Turquía",
     "group": ""
@@ -30,7 +34,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "K53 251299",
       "condition": "UNC"
     }
   ]

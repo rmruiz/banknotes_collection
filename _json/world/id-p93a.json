@@ -12,9 +12,12 @@
   },
   "year": 1964,
   "precio": 1188,
-  "numista": "",
+  "numista": "https://es.numista.com/203919",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:soldado",
+    "simbolo:roseta"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/16390-25_Sen-1964_Issue-Indonesia",
     "group": ""
@@ -31,7 +34,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "DCW 019985",
       "condition": "UNC"
     }
   ]

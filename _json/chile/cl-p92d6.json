@@ -11,9 +11,14 @@
   },
   "year": 1940,
   "precio": 15750,
-  "numista": "",
+  "numista": "https://es.numista.com/232959",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:bernardo_ohiggins",
+    "fauna:condor",
+    "lugar:santiago",
+    "simbolo:sello_del_banco_central_de_chile"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/20234-10_Pesos-1931-1947_Issues-Chile",
     "group": ""
@@ -30,7 +35,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "000595",
       "condition": "F"
     }
   ]

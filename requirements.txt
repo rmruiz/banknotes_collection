@@ -4,4 +4,4 @@ beautifulsoup4
 langchain
 reportlab
 langchain_community
-
+ddgs

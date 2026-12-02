@@ -12,9 +12,12 @@
   },
   "year": 1964,
   "precio": 1188,
-  "numista": "",
+  "numista": "https://es.numista.com/203843",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:voluntaria_en_uniforme",
+    "arte:patrones_geometricos_espirales"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/16389-10_Sen-1964_Issue-Indonesia",
     "group": ""
@@ -31,7 +34,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "XFV070296",
       "condition": "UNC"
     }
   ]

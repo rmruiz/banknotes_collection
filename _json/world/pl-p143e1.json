@@ -11,9 +11,13 @@
   },
   "year": 1986,
   "precio": 959,
-  "numista": "",
+  "numista": "https://es.numista.com/203926",
   "signatures": [],
-  "themes": [],
+  "themes": [
+    "personaje:ludwik_warynski",
+    "fauna:aguila",
+    "simbolo:escudo_de_polonia"
+  ],
   "colnect": {
     "url": "https://colnect.com/es/banknotes/banknote/3604-100_Złotych-1974-1993_Great_Poles_Issue-Polonia",
     "group": ""
@@ -30,7 +34,7 @@
   },
   "specimens": [
     {
-      "serial_number": "",
+      "serial_number": "RR 0300113",
       "condition": "UNC"
     }
   ]
