@@ -12,7 +12,10 @@
   "year": 2006,
   "precio": 5000,
   "numista": "https://en.numista.com/205659",
-  "signatures": [],
+  "signatures": [
+    "Corbo",
+    "Hernández"
+  ],
   "themes": [
     "flora:copihue",
     "personaje:gabriela_mistral",
@@ -25,7 +28,7 @@
   },
   "commemorative": false,
   "overprint": false,
-  "verificado": true,
+  "verificado": false,
   "notes": {
     "serie": "",
     "bank": "",

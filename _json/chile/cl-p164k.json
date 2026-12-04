@@ -20,12 +20,12 @@
     "lugar:parque_nacional_alberto_de_agostini"
   ],
   "colnect": {
-    "url": "",
+    "url": "https://colnect.com/es/banknotes/banknote/184277-10000_Pesos-2009-2025_Issue-Chile",
     "group": ""
   },
   "commemorative": false,
   "overprint": false,
-  "verificado": false,
+  "verificado": true,
   "notes": {
     "serie": "",
     "bank": "",
